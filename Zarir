@@ -1,0 +1,51 @@
+./usr/include $ git iog -p -1
+git: 'iog' is not a git command. See 'git --help'.
+
+The most similar command is
+        log
+.../usr/include $ git log
+error: cannot run pager: No such file or directory
+fatal: unable to execute pager 'pager'
+.../usr/include $ git log -p -1
+error: cannot run pager: No such file or directory
+fatal: unable to execute pager 'pager'
+.../usr/include $ git diff
+error: cannot run pager: No such file or directory
+fatal: unable to execute pager 'pager'
+.../usr/include $ git add -A
+.../usr/include $ git status
+On branch master
+nothing to commit, working tree clean
+.../usr/include $ git stage -A
+.../usr/include $ git status
+On branch master
+nothing to commit, working tree clean
+.../usr/include $ git remove -A
+git: 'remove' is not a git command. See 'git --help'.
+
+The most similar command is
+        remote
+.../usr/include $ touch zarir.txi
+.../usr/include $ git add -A
+.../usr/include $ git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   zarir.txi
+
+.../usr/include $ clone ^C
+.../usr/include $ clonehttps://github.com/zarirhossen45-max/Terminal-.git
+bash: clonehttps://github.com/zarirhossen45-max/Terminal-.git: No such file or directory
+.../usr/include $ clone https://github.com/zarirhossen45-max/Terminal-.git
+No command clone found, did you mean:
+ Command rclone in package rclone
+.../usr/include $ rclone https://github.com/zarirhossen45-max/Terminal-.git
+The program rclone is not installed. Install it by executing:
+ pkg install rclone
+.../usr/include $ git clone https://github.com/zarirhossen45-max/Terminal-.git
+Cloning into 'Terminal-'...
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (3/3), done.
+.../usr/include $
